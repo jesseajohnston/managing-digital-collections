@@ -49,7 +49,7 @@ project:
             - file: ./labs/lab-07-omeka-s-setup.md
         - title: "Lab/Quiz Solutions"
           children:
-            - file: ./labs/quiz-01-regex-solutions.ipynb
+            - file: ./labs/solutions-quiz-01-regex.ipynb
         - title: Course Project
           children:
             - file: ./labs/project-01a-collectionbuilder.md
