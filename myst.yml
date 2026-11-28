@@ -203,7 +203,7 @@ site:
   template: book-theme
   options:
     hide_myst_branding: true
-    #favicon: favicon.ico
+    favicon: assets/site/favicon.ico
     #logo: site_logo.png
     logo_text: Managing Digital Collections
     folders: true # maintains folder structure in folders/sections
