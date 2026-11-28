@@ -42,7 +42,7 @@ These are inspired in part from Al Sweigart, _Automate the Boring Stuff with Pyt
         url = 'https://raw.githubusercontent.com/morskyjezek/si676-2024-data/main/data/emails/mbox-short.txt'
         text = requests.get(url).text
 
-        ip_regex = re.compile(r'\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b')
+        ip_regex = re.compile(r'\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}')
 
         with open(OUT / 'ip-addresses.txt', 'w') as f:
             for mo in ip_regex.finditer(text):
