@@ -50,6 +50,7 @@ project:
         - title: "Lab/Quiz Solutions"
           children:
             - file: ./labs/solutions-quiz-01-regex.ipynb
+            - file: ./labs/solutions-lab04a-regex.md
         - title: Course Project
           children:
             - file: ./labs/project-01a-collectionbuilder.md
