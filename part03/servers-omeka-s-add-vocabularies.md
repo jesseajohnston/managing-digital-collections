@@ -15,7 +15,15 @@ First, find the RDF or schema file for the vocabulary that you want to add. Once
 - To import MODS, you can consult the MODS documentation from the Library of Congress, which provides the ontology in an RDF format. See: [https://www.loc.gov/standards/mods/modsrdf/](https://www.loc.gov/standards/mods/modsrdf/) (the OWL ontology encoding is an RDF document).
 - Omeka [suggests](https://omeka.org/s/docs/user-manual/content/vocabularies/#add-a-vocabulary): "Note that you may have to research in order to find the prefix, namespace URI, and label for the vocabulary, as these are not standardized. In addition to the vocabulary's website, you might consult [https://lov.linkeddata.es/dataset/lov/vocabs](https://lov.linkeddata.es/dataset/lov/vocabs)."
 - For MODS specifically, this thread explains how to find the importable MODS schema file: [https://forum.omeka.org/t/omeka-s-and-mods/9104](https://forum.omeka.org/t/omeka-s-and-mods/9104).
-- You can find files to import DC Terms or other vocabularies in metadata registries, such as [https://rdamsc.bath.ac.uk/](https://rdamsc.bath.ac.uk/) (maintained by the Research Data Alliance [RDA]), or Digital Ocean's [http://metadataregistry.org/](http://metadataregistry.org/).
+
+:::{seealso} Importing Other Vocabularies
+You can find files to import other vocabularies.
+Here are a few resources (current as of 2026):
+
+- look for **metadata registries**, such as [https://rdamsc.bath.ac.uk/](https://rdamsc.bath.ac.uk/) maintained by the Research Data Alliance [RDA], or Digital Ocean's [http://metadataregistry.org/](http://metadataregistry.org/).
+- Updated files for schema.org can be downloaded at <https://schema.org/docs/developers.html#defs>.
+- And if you cannot find a file for the desired vocabulary, or you want to make your own, consider the Omeka S [Custom Vocab](https://omeka.org/s/modules/CustomVocab/) module.
+:::
 
 ## Import the Vocabulary
 
