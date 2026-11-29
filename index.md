@@ -1,6 +1,6 @@
 ---
 title: Frontmatter
-date: 2026-10-29
+date: 2026-11-29
 site:
   hide_authors: false
 ---
