@@ -1,7 +1,5 @@
 ---
 title:  "Project 1a: A CollectionBuilder Site and Unique Collection"
-categories: assignments web collectionbuilder jekyll
-canvas-link:
 ---
 
 **Assignment Due: October 16, 2026**
