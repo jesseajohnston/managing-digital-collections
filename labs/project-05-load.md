@@ -1,8 +1,5 @@
 ---
 title:  "Project 5: Load Set (Metadata & Content) into Two New Presentation Sites"
-categories: activities assignments metadata python csv collection load
-canvas-link: https://umich.instructure.com/courses/779862/assignments/2943873
-published: true
 ---
 
 **Assignment Due: December 11**

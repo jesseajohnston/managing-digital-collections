@@ -1,6 +1,5 @@
 ---
 title: "Project 2: Designing a MAP"
-categories: activities assignments metadata map
 ---
 
 **Assignment Due: October 30**
