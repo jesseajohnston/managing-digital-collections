@@ -15,6 +15,7 @@ The questions asked you to 1) identify URIs based on resource IDs, 2) to identif
 These are as follows:
 
 | No. | Resource ID             | Resource page | LCCN       | permalink |
+| --- | --- | ------ | ---- | ------ |
 | 1.  | /resource/cph.3f05183/  | [https://www.loc.gov/resource/cph.3f05183/](https://www.loc.gov/resource/cph.3f05183/) | 98508155   | [https://lccn.loc.gov/98508155](https://lccn.loc.gov/98508155) |
 | 2.  | /resource/fsa.8d24709/  | [https://www.loc.gov/resource/fsa.8d24709/](https://www.loc.gov/resource/fsa.8d24709/) | 2017843202 | [https://lccn.loc.gov/2017843202](https://lccn.loc.gov/2017843202) |
 | 3.  | /resource/highsm.64003/ | [https://www.loc.gov/resource/highsm.64003/](https://www.loc.gov/resource/highsm.64003/) | 2020722343 | [https://lccn.loc.gov/2020722343](https://lccn.loc.gov/2020722343) |
