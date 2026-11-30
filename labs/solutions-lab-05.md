@@ -1,5 +1,5 @@
 ---
-title: "Python and Requests (Key)"
+title: "Python and Requests (Solutions)"
 ---
 
 ## Note
