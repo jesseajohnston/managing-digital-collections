@@ -221,9 +221,9 @@ print(item_data)
 ## Documenting your decisions
 
 For each field that you select to crosswalk into your new collection,
-you will need to create a MAP entry for each metadata element you choose. 
+you will need to create a MAP entry for each metadata element you choose.
 
-For each element, you will make two MAP entries: 
+For each element, you will make two MAP entries:
 
 1. List the term in the MAP table (see example below, or look at the samples linked in the assignment).
 2. Create a row in the DCTAP profile.
@@ -245,7 +245,6 @@ Taking as an example the date fields noted above, a sample MAP entry of the firs
 | Example Entry | 1916 |
 | Source (LOC) Attribute Name | date |
 | DC Mapping | dcterms:date |
-
 
 A DCTAP row for this might look as follows:
 
@@ -271,7 +270,6 @@ Your goal should be to crosswalk as much as possible from the items
 into your new collection presentation sites.
 
 Here's a draft table to start the process:
-
 
 | source field name | source field path/dict name | target | target namespace | notes |
 | --- | --- | --- | --- | --- |
