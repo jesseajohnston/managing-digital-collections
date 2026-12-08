@@ -275,7 +275,7 @@ Here's a draft table to start the process:
 
 | source field name | source field path/dict name | target | target namespace | notes |
 | --- | --- | --- | --- | --- |
-| title | item['title'] | dc:title | DCTerms | Title provided by the orginal metadata, could also be mapped to MODS:titleInfo:title or other fields in other namespaces | 
+| title | item['title'] | dc:title | DCTerms | Title provided by the orginal metadata, could also be mapped to MODS:titleInfo:title or other fields in other namespaces |
 | date | item['date'] | dc:date | DCTerms | This is a 4-digit year, corresponds to date of creation in most cases |
 | LC control number | item['item']['control_number'] | dc:identifier @type=lccn | DC Element with attribute | Corresponds to the Library of Congress Control Number |
 | creator | item['creator'] | dc:creator | DCTerms | Should be a name. May be repeated. If possible, are various roles needed? Such as 'photographer', 'author', etc. |
