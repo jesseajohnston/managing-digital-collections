@@ -118,6 +118,7 @@ project:
           # TODO: add chapters — see plan_changing_to_book_update_202607.md, Part 4
           children:
           - file: ./part04/01-present-transform-metadata.ipynb
+#          - file: ./part04/02-working-with-linked-data.md
         - title: "The Omeka S API and JSON-LD"
           children:
           - file: ./part04/omeka-s-api-basics.ipynb
