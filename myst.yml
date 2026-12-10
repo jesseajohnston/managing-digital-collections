@@ -124,7 +124,7 @@ project:
           - file: ./part04/omeka-s-api-basics.ipynb
           - file: ./part04/omeka-s-api-add-item.ipynb
           - file: ./part04/omeka-s-api-add-bulk.ipynb
-        - title: "Working with RDF Linked Data in Python"
+        - title: "Working with Linked Data in Omeka S"
           children:
             - file: ./part04/omeka-s-linked-data-demos.ipynb
             - file: ./part04/omeka-s-linked-data-load.ipynb
