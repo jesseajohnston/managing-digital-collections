@@ -20,7 +20,7 @@ and some level of descriptive metadata. Some are available via APIs, but some wi
 | [U-M Digital Collections](https://www.lib.umich.edu/collections/digital-collections/) | {abbr}`🔴 No` | {abbr}`⚪ Unknown (varies)` | Images, text | More than 200 thematic collections, some of which could be suitable, all interesting topics |
 :::
 
-The status column in [](#dig-collex-list) uses the following icons:
+The status columns in [](#dig-collex-list) use the following icons:
 
 - 🟢 yes or openly available
 - 🟡 conditional (varies by item, or requires a key or account)
