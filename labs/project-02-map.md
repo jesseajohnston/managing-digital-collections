@@ -96,7 +96,7 @@ You can find some examples of MAPs at the [DLF's MAP "clearinghouse" project](ht
 
 ### Resources
 
-- From the book, see [](/part02/03-metadata-application-profile-design.md).
+- From the book, see [](/part03/apis-04-map-design.ipynb).
 - [Sample MAP Planning (Google Sheet used in class)](https://docs.google.com/spreadsheets/d/1qQvWRJ7Ki_yZx0dLKedljyfyTvp1981VnhxWRW-NrVI/edit?usp=drive_link)
 
 :::{tip} Some Tips and Starting Points for Your MAP Design
