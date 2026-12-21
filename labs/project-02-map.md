@@ -99,6 +99,10 @@ You can find some examples of MAPs at the [DLF's MAP "clearinghouse" project](ht
 - [](/part02/03-metadata-application-profile-design.md)
 - [Sample MAP Planning (Google Sheet used in class)](https://docs.google.com/spreadsheets/d/1qQvWRJ7Ki_yZx0dLKedljyfyTvp1981VnhxWRW-NrVI/edit?usp=drive_link)
 
-:::{tip} Tips MAP design and creation
-In brief, how can you start a MAP and what should it contain? Begin with a table of terms that you extract from the source collection (loc.gov or other); map out crosswalks from those terms to standard metadata elements that you will use in your collection, determining equivalents or other relationships (in this case, you will likely use mostly Dublin Core and MODS elements, but you may consider others if you like); finally, document the crosswalk with notes explaining the source and target fields, why the target field is the best choice, any considerations (like information that may be lost), and conventions on data encoding. The latter elements will be most useful when building the transformation script.
+:::{tip} Some Tips and Starting Points for Your MAP Design
+In brief, how can you start a MAP and what should it contain? A few tips:
+
+1. Begin with a table of terms that you extract from the source collection (loc.gov or other);
+2. Map out crosswalks from those terms to standard metadata elements that you will use in your collection, determining equivalents or other relationships (in this case, you will likely use mostly Dublin Core and MODS elements, but you may consider others if you like);
+3. Document the crosswalk with notes explaining the source and target fields, why the target field is the best choice, any considerations (like information that may be lost), and conventions on data encoding. **The notes on the keys in the source JSON will be very useful when building the transformation script.**
 :::
